@@ -2,38 +2,6 @@
 #!desc = 由 Hey-sayiwanna TaobaoFlashPure.plugin v29 转换，脚本直引原仓库
 #!author = Hey-sayiwanna
 
-[filter_local]
-host, o2oad.elemecdn.com, reject
-host, amdc.m.ele.me, reject
-host, amdc.m.taobao.com, reject
-host, amdc.alibabachengdun.com, reject
-host, httpdns.alicdn.com, reject
-host, ems.youku.com, reject
-host, hudong.alicdn.com, reject
-host, tunion-api.m.taobao.com, reject
-host-suffix, client-api.ele.me, reject
-host-suffix, grand.ele.me, reject
-host-suffix, mobile-pubt.ele.me, reject
-host-suffix, newton-api.ele.me, reject
-host-suffix, ut.ele.me, reject
-host, wgo.mmstat.com, reject
-host, log.mmstat.com, reject
-host, loggw-ex.alipay.com, reject
-host, adashx.m.taobao.com, reject
-host, h-adashx.ut.taobao.com, reject
-host, adashbc.ut.taobao.com, reject
-host, adashxgc.ut.taobao.com, reject
-host, m-adash.m.taobao.com, reject
-host-suffix, ele.me, direct
-host-suffix, elemecdn.com, direct
-host-suffix, taobao.com, direct
-host-suffix, alicdn.com, direct
-host-suffix, aliyuncs.com, direct
-host-suffix, aliapp.org, direct
-host-suffix, alibabachengdun.com, direct
-host-suffix, alipay.com, direct
-host-suffix, alipayobjects.com, direct
-
 [rewrite_local]
 ^https?:\/\/elemecdn\.com\/.+\/sitemap url reject
 ^https?:\/\/fuss10\.elemecdn\.com\/.+\/w\/(?:640|750|1080|1125|1170|1179|1206|1290)\/h\/\d{3,4} url reject
