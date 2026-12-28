@@ -1,0 +1,37 @@
+#!name = Hey腾讯视频(QX转换)
+#!desc = Hey v1.35 转换，脚本直引原仓库
+#!author = Hey-sayiwanna
+
+[filter_local]
+ip-cidr, 119.29.29.98/32, reject
+host, iacc.stgw.qq.com, reject
+host, tacc.video.qq.com, reject
+host, v6-accvideo.wns.qq.com, reject
+host, accvideo.wns.qq.com, reject
+host, disp-qryapi.3g.qq.com, reject
+host, iacc.rec.qq.com, reject
+host, dp3.qq.com, reject
+host-suffix, gdt.qq.com, reject
+host, pgdt.gtimg.cn, reject
+host, pgdt.ugdtimg.com, reject
+host, adsmind.gdtimg.com, reject
+host, adsmind.ugdtimg.com, reject
+host, qzs.gdtimg.com, reject
+host, wa.gtimg.com, reject
+host, ugd.gtimg.com, reject
+host, review.gdtimg.com, reject
+host, amsweb-cdn-gz-1258344696.file.myqcloud.com, reject
+host-suffix, tanx.com, reject
+host-suffix, reachmax.cn, reject
+host-suffix, miaozhen.com, reject
+
+[rewrite_local]
+^https?:\/\/(?!fairplay\.)[^\/]+\.l\.qq\.com\/ url reject-dict
+^https?:\/\/ossgw\.alicdn\.com\/creatives-assets\/ url reject-dict
+^https?:\/\/video-(?:mobile-tech|public)-1258344701\.shiply-cdn\.qq\.com\/reshub\/qqvideo\/(?:app_cold_launch_home_splash_|ams_immediate_wns\/) url reject-dict
+^https?:\/\/(?:i|t?pbaccess)\.video\.qq\.com\/(?:$|trpc\.[^?]*)(?:\?.*)?$ url script-request-body https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.35.js
+^https?:\/\/(?:i\.video\.qq\.com\/|(?:t?pbaccess)\.video\.qq\.com\/(?:$|trpc\.[^?]*)|iacc\.qq\.com\/|config\.ab\.qq\.com\/tab\/(?:GetTabRemoteConfig|GetTabToggle))(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.35.js
+^https:\/\/rdelivery\.qq\.com\/v1\/sdkconfig\/get(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.35.js
+
+[mitm]
+hostname = i.video.qq.com,pbaccess.video.qq.com,tpbaccess.video.qq.com,iacc.qq.com,config.ab.qq.com,rdelivery.qq.com,*.l.qq.com,ossgw.alicdn.com,video-mobile-tech-1258344701.shiply-cdn.qq.com,video-public-1258344701.shiply-cdn.qq.com
