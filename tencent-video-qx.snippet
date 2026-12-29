@@ -30,7 +30,7 @@ host-suffix, miaozhen.com, reject
 ^https?:\/\/ossgw\.alicdn\.com\/creatives-assets\/ url reject-dict
 ^https?:\/\/video-(?:mobile-tech|public)-1258344701\.shiply-cdn\.qq\.com\/reshub\/qqvideo\/(?:app_cold_launch_home_splash_|ams_immediate_wns\/) url reject-dict
 ^https?:\/\/(?:i|t?pbaccess)\.video\.qq\.com\/(?:$|trpc\.[^?]*)(?:\?.*)?$ url script-request-body https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.35.js
-^https?:\/\/(?:i\.video\.qq\.com\/|(?:t?pbaccess)\.video\.qq\.com\/(?:$|trpc\.[^?]*)|iacc\.qq\.com\/|config\.ab\.qq\.com\/tab\/(?:GetTabRemoteConfig|GetTabToggle))(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.35.js
+^https?:\/\/(?:i\.video\.qq\.com\/|(?:t?pbaccess)\.video\.qq\.com\/(?:$|trpc\.[^?]*)|iacc\.qq\.com\/|config\.ab\.qq\.com\/tab\/(?:GetTabToggle))(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.35.js
 ^https:\/\/rdelivery\.qq\.com\/v1\/sdkconfig\/get(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.35.js
 
 [mitm]
